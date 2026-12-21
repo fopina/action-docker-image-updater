@@ -1,4 +1,4 @@
-FROM python:3.16.0a2-alpine AS base
+FROM python:3.16.0a3-alpine AS base
 RUN pip install --no-cache-dir uv
 
 # --- builder
